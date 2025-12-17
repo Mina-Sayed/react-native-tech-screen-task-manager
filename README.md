@@ -1,50 +1,33 @@
-# Welcome to your Expo app 👋
+# React Native Task Manager
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple Task Manager app built with React Native and Expo.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **Add Task**: Create new tasks with a title.
+- **Complete Task**: Toggle tasks as completed (visual feedback with strikethrough).
+- **Delete Task**: Remove tasks from the list.
+- **Task List**: Scrollable list of all tasks.
+- **Persisted State**: (Note: Current implementation uses in-memory state as per requirements).
 
-   ```bash
-   npm install
-   ```
+## Setup Instructions
 
-2. Start the app
+1.  **Prerequisites**: Ensure you have Node.js and npm/yarn installed.
+2.  **Install Dependencies**:
+    ```bash
+    cd ChapterOne
+    npm install
+    ```
+3.  **Run the App**:
+    ```bash
+    npm start
+    ```
+    - Scan the QR code with the Expo Go app on your Android/iOS device.
+    - Or press `a` for Android emulator, `i` for iOS simulator (requires setup).
 
-   ```bash
-   npx expo start
-   ```
+## Technologies Used
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- **React Native**: Core framework.
+- **Expo**: Development platform and router.
+- **TypeScript**: For type safety.
+- **React Hooks**: `useState` for state management.
